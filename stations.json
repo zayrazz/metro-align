@@ -1,0 +1,4192 @@
+[
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Angrignon",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Main exit alcove",
+                          "note":  "Stairs up to mezzanine and Angrignon bus terminal from the alighting platform."
+                      },
+                      {
+                          "name":  "Main Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Elevator next to main stairs",
+                          "note":  "Step-free elevator to mezzanine and bus terminal."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Angrignon",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Main boarding alcove",
+                          "note":  "Stairs connecting the Honoré-Beaugrand boarding platform and mezzanine."
+                      },
+                      {
+                          "name":  "Main Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Elevator next to main stairs",
+                          "note":  "Step-free elevator connecting the Honoré-Beaugrand boarding platform and mezzanine."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Assomption",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard de l\u0027Assomption exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard de l\u0027Assomption exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Assomption",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard de l\u0027Assomption exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard de l\u0027Assomption exit (offset toward rear of train)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Atwater",
+        "exits":  [
+                      {
+                          "name":  "Westmount Square / Dawson College",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "West alcove",
+                          "note":  "Stairs up to mezzanine serving Westmount Square and Dawson College."
+                      },
+                      {
+                          "name":  "De Maisonneuve (Exit A) / Dawson College — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Elevator near Exit A",
+                          "note":  "Step-free elevator to mezzanine near De Maisonneuve (Exit A) and Dawson College."
+                      },
+                      {
+                          "name":  "De Maisonneuve (Exit A)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "East alcove",
+                          "note":  "Stairs up to mezzanine near De Maisonneuve (Exit A) and Dawson College."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Atwater",
+        "exits":  [
+                      {
+                          "name":  "Sainte-Catherine (Exit B) / Alexis-Nihon",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "East alcove",
+                          "note":  "Stairs up to mezzanine near Sainte-Catherine (Exit B) and Alexis-Nihon."
+                      },
+                      {
+                          "name":  "Alexis-Nihon / Sainte-Catherine (Exit B) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center elevator",
+                          "note":  "Step-free elevator to mezzanine near Alexis-Nihon and Sainte-Catherine (Exit B)."
+                      },
+                      {
+                          "name":  "Alexis-Nihon (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "West alcove",
+                          "note":  "Stairs up to mezzanine serving Alexis-Nihon and Westmount Square."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Beaudry",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sainte-Catherine exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sainte-Catherine exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Beaudry",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sainte-Catherine exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sainte-Catherine exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Transfer – Yellow (Longueuil-UdS)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front transfer corridor",
+                          "note":  "Stairs and escalator to Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Sortie (Front Exit)",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Front-mid stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Côte-Vertu) (Front)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Front-mid stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Côte-Vertu) (Mid-Back)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Mid-back stairs",
+                          "note":  "Stairs to Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Elevator 5 – Orange (Montmorency), Sortie \u0026 Other Directions",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Elevator 5",
+                          "note":  "Elevator up to Orange Line (Montmorency), main exit (Sortie), and other directions."
+                      },
+                      {
+                          "name":  "Sortie (Back Exit)",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Back stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Back transfer corridor",
+                          "note":  "Escalator and stairs to Orange Line (Montmorency)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Sortie (Front Exit)",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Montmorency) (Front)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front transfer corridor",
+                          "note":  "Escalator and stairs to Orange Line (Montmorency)."
+                      },
+                      {
+                          "name":  "Sortie (Front-Mid Exit)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Montmorency) (Front-Mid)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid transfer corridor",
+                          "note":  "Escalator and stairs to Orange Line (Montmorency)."
+                      },
+                      {
+                          "name":  "Sortie (Mid-Front Exit)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front corridor",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Côte-Vertu) (Mid-Front)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front corridor",
+                          "note":  "Escalator and stairs to Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Transfer – Yellow (Longueuil-UdS) (Mid-Front)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front corridor",
+                          "note":  "Escalator and stairs to Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Sortie (Back Exit)",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Back corridor near Elevator 4",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Orange (Côte-Vertu) (Back)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Back corridor near Elevator 4",
+                          "note":  "Escalator and stairs to Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Transfer – Yellow (Longueuil-UdS) (Back)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Back corridor",
+                          "note":  "Stairs and escalator to Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Elevator 4 – Orange (Côte-Vertu), Sortie \u0026 Yellow Overpass*",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Elevator 4",
+                          "note":  "Elevator up to Orange Line (Côte-Vertu), Sortie, and other directions; down to Yellow Line overpass only (*no elevator to Yellow platforms yet)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Cadillac",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sherbrooke exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sherbrooke exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Cadillac",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sherbrooke exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Rue Sherbrooke exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Charlevoix",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Back-mid escalator alcove",
+                          "note":  "Escalator up from the upper stacked platform to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Charlevoix",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid alcove",
+                          "note":  "Stairs up from the lower stacked platform to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "De l\u0027Église",
+        "exits":  [
+                      {
+                          "name":  "Rue Wellington",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Far front end (Wellington sign)",
+                          "note":  "Escalator and stairs up to Rue Wellington exit from the lower stacked platform."
+                      },
+                      {
+                          "name":  "Rue de l\u0027Église",
+                          "type":  "escalator",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Center alcove (De l\u0027Église sign)",
+                          "note":  "Escalator and stairs up to Rue de l\u0027Église exit from the lower stacked platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "De l\u0027Église",
+        "exits":  [
+                      {
+                          "name":  "Rue de l\u0027Église",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Center alcove (De l\u0027Église sign)",
+                          "note":  "Stairs up to Rue de l\u0027Église exit from the upper stacked platform."
+                      },
+                      {
+                          "name":  "Rue Wellington",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Far rear end (Wellington sign)",
+                          "note":  "Stairs up to Rue Wellington exit from the upper stacked platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Frontenac",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid exit (west staircase)",
+                          "note":  "Stairs to main mezzanine and Rue Ontario exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid exit (east staircase)",
+                          "note":  "Stairs to main mezzanine and Rue Ontario exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Frontenac",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Back-mid exit (east staircase)",
+                          "note":  "Stairs to main mezzanine and Rue Ontario exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Back-mid exit (west staircase)",
+                          "note":  "Stairs to main mezzanine and Rue Ontario exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Guy-Concordia",
+        "exits":  [
+                      {
+                          "name":  "Saint-Mathieu (Exit A)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Twin staircases up to Rue Saint-Mathieu (Exit A)."
+                      },
+                      {
+                          "name":  "Guy (Exit B)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Twin staircases up to Rue Guy (Exit B)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Guy-Concordia",
+        "exits":  [
+                      {
+                          "name":  "Guy (Exit B)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Twin staircases up to Rue Guy (Exit B)."
+                      },
+                      {
+                          "name":  "Saint-Mathieu (Exit A)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Twin staircases up to Rue Saint-Mathieu (Exit A)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Honoré-Beaugrand",
+        "exits":  [
+                      {
+                          "name":  "Main Access Stairs",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Boarding platform",
+                          "note":  "Stairs from mezzanine to Angrignon-bound boarding platform."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Boarding platform",
+                          "note":  "Accessible elevator to Angrignon-bound boarding platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Honoré-Beaugrand",
+        "exits":  [
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Arrival terminus",
+                          "note":  "Accessible elevator from terminus arrival platform to mezzanine and bus terminal."
+                      },
+                      {
+                          "name":  "Main Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Arrival terminus",
+                          "note":  "Stairs from terminus arrival platform to mezzanine and Honoré-Beaugrand bus terminal."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Jolicoeur",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center platform alcove",
+                          "note":  "Central stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Main Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Elevator beside center stairs",
+                          "note":  "Step-free elevator at the center of the platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Jolicoeur",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center platform alcove",
+                          "note":  "Central stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Main Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Elevator beside center stairs",
+                          "note":  "Step-free elevator at the center of the platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Joliette",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "",
+                          "note":  "Single exit staircase leading to mezzanine and Rue Hochelaga."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Joliette",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "",
+                          "note":  "Single exit staircase leading to mezzanine and Rue Hochelaga."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Langelier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard Langelier exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard Langelier exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Langelier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard Langelier exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Boulevard Langelier exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "LaSalle",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid alcove",
+                          "note":  "Stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front alcove",
+                          "note":  "Stairs up to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "LaSalle",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Back-mid alcove",
+                          "note":  "Single staircase up to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Lionel-Groulx",
+        "exits":  [
+                      {
+                          "name":  "Transfer to Orange Line (Côte-Vertu)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 1–9",
+                          "landmark":  "Opposite side of lower island platform",
+                          "note":  "Direct same-level cross-platform transfer to Orange Line direction Côte-Vertu."
+                      },
+                      {
+                          "name":  "Sortie / Exit \u0026 Upper Platform (East Escalators)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Escalators up to upper platform \u0026 exit",
+                          "note":  "Escalators up to upper platform for street exit and transfers to Honoré-Beaugrand / Montmorency."
+                      },
+                      {
+                          "name":  "Elevator to Upper Platform \u0026 Exit",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center elevator",
+                          "note":  "Elevator up to upper platform for transfers and street exit."
+                      },
+                      {
+                          "name":  "Transfer to Upper Platform (West Escalator)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Escalator up to upper platform",
+                          "note":  "Escalator up to upper platform for Green Line (Honoré-Beaugrand) and Orange Line (Montmorency)."
+                      },
+                      {
+                          "name":  "Transfer to Upper Platform (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Stairs up to upper platform",
+                          "note":  "Stairs up to upper platform for Green Line (Honoré-Beaugrand) and Orange Line (Montmorency)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Lionel-Groulx",
+        "exits":  [
+                      {
+                          "name":  "Transfer to Orange Line (Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 1–9",
+                          "landmark":  "Opposite side of upper island platform",
+                          "note":  "Direct same-level cross-platform transfer to Orange Line direction Montmorency."
+                      },
+                      {
+                          "name":  "Transfer to Lower Platform (Stairs)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Stairs down to lower platform",
+                          "note":  "Stairs down to lower platform for Orange Line (Côte-Vertu) and Green Line (Angrignon)."
+                      },
+                      {
+                          "name":  "Transfer to Lower Platform (Escalator)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Escalator down to lower platform",
+                          "note":  "Escalator down to lower platform for Orange Line (Côte-Vertu) and Green Line (Angrignon)."
+                      },
+                      {
+                          "name":  "Transfer Elevator to Lower Platform",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center elevator to lower platform",
+                          "note":  "Elevator down to lower platform for Orange Line (Côte-Vertu) and Green Line (Angrignon)."
+                      },
+                      {
+                          "name":  "Sortie / Exit (West Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Sortie / Exit passage",
+                          "note":  "Escalator and stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Sortie / Exit elevator",
+                          "note":  "Elevator up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit (East Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Sortie / Exit passage",
+                          "note":  "Escalator and stairs up to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "McGill",
+        "exits":  [
+                      {
+                          "name":  "McGill College (Exit F) / 705 De Maisonneuve Ouest (Exit G)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Far front end of platform",
+                          "note":  "Stairs up to McGill College (Exit F) and 705 De Maisonneuve Ouest (Exit G)."
+                      },
+                      {
+                          "name":  "McGill College (Exit F) / 705 De Maisonneuve Ouest (Exit G) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Elevator at far front end",
+                          "note":  "Step-free elevator to McGill College (Exit F) and 705 De Maisonneuve Ouest (Exit G)."
+                      },
+                      {
+                          "name":  "McGill College (Exit F) — Stairs",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front alcove",
+                          "note":  "Stairs up to mezzanine serving McGill College (Exit F) and 705 De Maisonneuve Ouest (Exit G)."
+                      },
+                      {
+                          "name":  "Tour Intact Le 2020",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front alcove",
+                          "note":  "Escalator and stairs up toward Tour Intact Le 2020."
+                      },
+                      {
+                          "name":  "Robert-Bourassa (Exit B) / Place London Life",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Back-mid alcove",
+                          "note":  "Escalator and stairs up toward Robert-Bourassa (Exit B) and Place London Life."
+                      },
+                      {
+                          "name":  "Union Nord (Exit A) / 2021 Union",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear alcove",
+                          "note":  "Stairs up toward Union Nord (Exit A) and 2021 Union."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "McGill",
+        "exits":  [
+                      {
+                          "name":  "Union Sud (Exit C)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front alcove",
+                          "note":  "Stairs up toward Union Sud (Exit C)."
+                      },
+                      {
+                          "name":  "De Maisonneuve Est (Exit D) / Tour KPMG - Promenades Cathédrale",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid alcove",
+                          "note":  "Escalator and stairs up toward De Maisonneuve Est (Exit D), Tour KPMG, and Promenades Cathédrale."
+                      },
+                      {
+                          "name":  "Centre Eaton (Mid Stairs \u0026 Escalator)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Back-mid alcove",
+                          "note":  "Escalator and stairs up toward Centre Eaton."
+                      },
+                      {
+                          "name":  "De Maisonneuve Ouest (Exit E)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear alcove",
+                          "note":  "Stairs up toward De Maisonneuve Ouest (Exit E) and Centre Eaton."
+                      },
+                      {
+                          "name":  "REM / Centre Eaton (Platform-Level Access)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Direct platform-level passage at rear of train",
+                          "note":  "Step-free platform-level access to Centre Eaton, REM McGill station, and De Maisonneuve Ouest (Exit E)."
+                      },
+                      {
+                          "name":  "Centre Eaton / De Maisonneuve Ouest (Exit E) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Elevator at far rear end",
+                          "note":  "Step-free elevator at the far west end near REM and Centre Eaton access."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Monk",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center platform alcove",
+                          "note":  "Single central staircase up to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Monk",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Wide center platform alcove",
+                          "note":  "Staircases at both ends of the Cars 4–5 alcove up to mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Papineau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Stairs up to main mezzanine and Rue Sainte-Catherine exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "",
+                          "note":  "Stairs up to main mezzanine and Rue Sainte-Catherine exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Papineau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Stairs up to main mezzanine and Rue Sainte-Catherine exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "",
+                          "note":  "Stairs up to main mezzanine and Rue Sainte-Catherine exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Peel",
+        "exits":  [
+                      {
+                          "name":  "Peel Ouest",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "West alcove",
+                          "note":  "Escalator and stairs up to Peel Ouest exit."
+                      },
+                      {
+                          "name":  "Peel Ouest / Metcalfe (Center Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Center alcove",
+                          "note":  "Twin staircases up to central mezzanine between Peel Ouest and Metcalfe."
+                      },
+                      {
+                          "name":  "Metcalfe",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "East alcove",
+                          "note":  "Escalator and stairs up to Metcalfe exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Peel",
+        "exits":  [
+                      {
+                          "name":  "Peel Est / Cours Mont-Royal",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "East alcove",
+                          "note":  "Escalator and stairs up to Peel Est and Cours Mont-Royal."
+                      },
+                      {
+                          "name":  "Stanley / Peel Est (Center Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Center alcove",
+                          "note":  "Twin staircases up to central mezzanine between Stanley and Peel Est / Cours Mont-Royal."
+                      },
+                      {
+                          "name":  "Stanley",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "West alcove",
+                          "note":  "Escalator and stairs up to Stanley exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Pie-IX",
+        "exits":  [
+                      {
+                          "name":  "West Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front platform stairs",
+                          "note":  "Stairs to west exit."
+                      },
+                      {
+                          "name":  "Central Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Central mezzanine (west stairs)",
+                          "note":  "Stairs to central mezzanine and Boulevard Pie-IX."
+                      },
+                      {
+                          "name":  "Central Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Central mezzanine (east stairs)",
+                          "note":  "Stairs to central mezzanine and Olympic Stadium access."
+                      },
+                      {
+                          "name":  "East Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Beside elevator",
+                          "note":  "Stairs to east exit and Olympic Stadium."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "East end of platform",
+                          "note":  "Accessible elevator to mezzanine and street level."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Pie-IX",
+        "exits":  [
+                      {
+                          "name":  "East Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Beside elevator",
+                          "note":  "Stairs to east exit and Olympic Stadium."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Front-mid platform",
+                          "note":  "Accessible elevator to mezzanine and street level."
+                      },
+                      {
+                          "name":  "Central Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Central mezzanine (east stairs)",
+                          "note":  "Stairs to central mezzanine and Olympic Stadium access."
+                      },
+                      {
+                          "name":  "Central Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Central mezzanine (west stairs)",
+                          "note":  "Stairs to central mezzanine and Boulevard Pie-IX."
+                      },
+                      {
+                          "name":  "West Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear platform stairs",
+                          "note":  "Stairs to west exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Place-des-Arts",
+        "exits":  [
+                      {
+                          "name":  "De Bleury Nord (Exit D)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Far front alcove",
+                          "note":  "Stairs up to De Bleury Nord (Exit D)."
+                      },
+                      {
+                          "name":  "De Bleury Nord (Exit D) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Elevator near front of platform",
+                          "note":  "Step-free elevator to mezzanine near De Bleury Nord (Exit D)."
+                      },
+                      {
+                          "name":  "Jeanne-Mance / Mezzanine (Center Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Center alcove",
+                          "note":  "Stairs up to central mezzanine."
+                      },
+                      {
+                          "name":  "UQAM / Complexe des sciences (Exit B)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Back-mid alcove",
+                          "note":  "Escalator and stairs up toward UQAM and Complexe des sciences (Exit B)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Place-des-Arts",
+        "exits":  [
+                      {
+                          "name":  "Place des Arts / Jeanne-Mance (Exit A)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front-mid alcove",
+                          "note":  "Escalator and stairs up toward Place des Arts and Jeanne-Mance (Exit A)."
+                      },
+                      {
+                          "name":  "Jeanne-Mance (Exit A) — Center Stairs",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Center alcove",
+                          "note":  "Stairs up to central mezzanine near Jeanne-Mance (Exit A)."
+                      },
+                      {
+                          "name":  "De Bleury Sud (Exit C) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Elevator near rear of platform",
+                          "note":  "Step-free elevator to mezzanine near De Bleury Sud (Exit C)."
+                      },
+                      {
+                          "name":  "De Bleury Sud (Exit C)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Far rear alcove",
+                          "note":  "Stairs up to De Bleury Sud (Exit C)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Préfontaine",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "West staircase",
+                          "note":  "Stairs to mezzanine and Rue Hochelaga exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "East staircase",
+                          "note":  "Stairs to mezzanine and Rue Hochelaga exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Accessible elevator to mezzanine and street level."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Préfontaine",
+        "exits":  [
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "",
+                          "note":  "Accessible elevator to mezzanine and street level."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "East staircase",
+                          "note":  "Stairs to mezzanine and Rue Hochelaga exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "West staircase",
+                          "note":  "Stairs to mezzanine and Rue Hochelaga exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Radisson",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine, Rue Sherbrooke, and Radisson bus terminal."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine, Rue Sherbrooke, and Radisson bus terminal."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Radisson",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine, Rue Sherbrooke, and Radisson bus terminal."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine, Rue Sherbrooke, and Radisson bus terminal."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Saint-Laurent",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front alcove",
+                          "note":  "Stairs up to mezzanine and Boulevard Saint-Laurent exit."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Front-mid alcove",
+                          "note":  "Stairs up to mezzanine and Boulevard Saint-Laurent exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Saint-Laurent",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Back-mid alcove",
+                          "note":  "Stairs up to mezzanine and Boulevard Saint-Laurent exit."
+                      },
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear alcove",
+                          "note":  "Stairs up to mezzanine and Boulevard Saint-Laurent exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Verdun",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "First rear alcove",
+                          "note":  "Stairs up toward mezzanine and Rue de Verdun exit."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Rearmost alcove",
+                          "note":  "Stairs up toward mezzanine and Rue de Verdun exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Verdun",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front platform alcove",
+                          "note":  "Stairs up to mezzanine and Rue de Verdun exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Angrignon",
+        "destination":  "Viau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "West staircase",
+                          "note":  "Stairs to mezzanine and Rue Viau / Olympic Park exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "East staircase",
+                          "note":  "Stairs to mezzanine and Rue Viau / Olympic Park exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Far rear of platform",
+                          "note":  "Accessible elevator at the rear end of the platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Green",
+        "direction":  "Honoré-Beaugrand",
+        "destination":  "Viau",
+        "exits":  [
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Far front of platform",
+                          "note":  "Accessible elevator at the front end of the platform."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "East staircase",
+                          "note":  "Stairs to mezzanine and Rue Viau / Olympic Park exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "West staircase",
+                          "note":  "Stairs to mezzanine and Rue Viau / Olympic Park exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Beaubien",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Stairs – Car 3)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Center of Car 3",
+                          "note":  "Stairs up to the mezzanine at Car 3."
+                      },
+                      {
+                          "name":  "Main Exit (Stairs – Car 4)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Paired staircases at Car 4",
+                          "note":  "Two staircases up to the mezzanine at Car 4."
+                      },
+                      {
+                          "name":  "Main Exit (Stairs – Car 5)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Front of Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Beaubien",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Stairs – Car 5)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Rear of Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      },
+                      {
+                          "name":  "Main Exit (Stairs – Car 6)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Center of Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      },
+                      {
+                          "name":  "Main Exit (Stairs – Car 7)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Center of Car 7",
+                          "note":  "Stairs up to the mezzanine at Car 7."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Elevator 4 – Green (Honoré-Beaugrand) \u0026 Yellow Overpass*",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Elevator 4 (front alcove)",
+                          "note":  "Elevator down to Green Line (Honoré-Beaugrand) and Yellow Line overpass only; no elevator down to Yellow Line platforms yet."
+                      },
+                      {
+                          "name":  "Sortie (Front Exit)",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front exit stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand) \u0026 Yellow (Longueuil-UdS)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front transfer corridor",
+                          "note":  "Escalator and stairs to Green Line (Honoré-Beaugrand) and Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Elevator 2 – Sortie \u0026 Other Directions",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Elevator 2",
+                          "note":  "Elevator up to main exit (Sortie) and other line directions."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand) \u0026 Yellow (Longueuil-UdS) (Mid-Front)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Beside Elevator 2",
+                          "note":  "Stairs and escalator down to Green Line (Honoré-Beaugrand) and Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Sortie (Mid-Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front exit stairs",
+                          "note":  "Stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Angrignon) \u0026 Yellow (Longueuil-UdS)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front transfer corridor",
+                          "note":  "Stairs and escalator to Green Line (Angrignon) and Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Angrignon)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Centre platform stairs",
+                          "note":  "Direct stairs to Green Line (Angrignon)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Transfer – Green (Angrignon)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Mid-back transfer corridor",
+                          "note":  "Stairs and escalator down to Green Line (Angrignon)."
+                      },
+                      {
+                          "name":  "Elevator 5 – Green (Angrignon)",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Elevator 5",
+                          "note":  "Elevator down to Green Line (Angrignon)."
+                      },
+                      {
+                          "name":  "Sortie (Mid-Back Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Beside Elevator 5",
+                          "note":  "Stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Elevator 3 – Sortie \u0026 Other Directions",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "Elevator 3",
+                          "note":  "Elevator up to main exit (Sortie) and other line directions."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand) \u0026 Yellow (Longueuil-UdS)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "Beside Elevator 3",
+                          "note":  "Stairs and escalator to Green Line (Honoré-Beaugrand) and Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      },
+                      {
+                          "name":  "Sortie (Back Exit)",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Back exit stairs \u0026 escalator",
+                          "note":  "Escalator and stairs to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Back corridor",
+                          "note":  "Escalator and stairs down to Green Line (Honoré-Beaugrand)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand) \u0026 Yellow (Longueuil-UdS) (Rear)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rearmost transfer corridor",
+                          "note":  "Stairs and escalator to Green Line (Honoré-Beaugrand) and Yellow Line (Longueuil–Université-de-Sherbrooke)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Bonaventure",
+        "exits":  [
+                      {
+                          "name":  "West Access (Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front half of Car 3",
+                          "note":  "Escalator and adjacent stairs at Car 3 lead to the main mezzanine."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear end of Car 4",
+                          "note":  "Step-free elevator at Car 4 to the mezzanine."
+                      },
+                      {
+                          "name":  "East Access (Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Rear half of Car 7",
+                          "note":  "Escalator and adjacent stairs at Car 7 lead to the mezzanine."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Bonaventure",
+        "exits":  [
+                      {
+                          "name":  "East Access (Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front half of Car 3",
+                          "note":  "Escalator and adjacent stairs at Car 3 lead to the mezzanine."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front end of Car 6",
+                          "note":  "Step-free elevator at Car 6 to the mezzanine."
+                      },
+                      {
+                          "name":  "West Access (Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Rear half of Car 7",
+                          "note":  "Escalator and adjacent stairs at Car 7 lead to the main mezzanine."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Cartier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Beside Car 8 stairs",
+                          "note":  "Step-free elevator access at Car 8."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Car 8",
+                          "note":  "Stairs up to the mezzanine at Car 8."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Cartier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Car 2",
+                          "note":  "Stairs up to the mezzanine at Car 2."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Beside Car 2 stairs",
+                          "note":  "Step-free elevator access at Car 2."
+                      },
+                      {
+                          "name":  "Main Exit (Mid-Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Car 4",
+                          "note":  "Stairs up to the mezzanine at Car 4."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Champ-de-Mars",
+        "exits":  [
+                      {
+                          "name":  "West Staircase",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Middle of Car 4",
+                          "note":  "Staircase at Car 4 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front end of Car 6",
+                          "note":  "Step-free elevator at the front of Car 6 to the mezzanine and street level."
+                      },
+                      {
+                          "name":  "East Staircase",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Middle of Car 6",
+                          "note":  "Staircase at Car 6 leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Champ-de-Mars",
+        "exits":  [
+                      {
+                          "name":  "East Staircase",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Middle of Car 4",
+                          "note":  "Staircase at Car 4 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear end of Car 4",
+                          "note":  "Step-free elevator at the rear of Car 4 to the mezzanine and street level."
+                      },
+                      {
+                          "name":  "West Staircase",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Middle of Car 6",
+                          "note":  "Staircase at Car 6 leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Côte-Sainte-Catherine",
+        "exits":  [
+                      {
+                          "name":  "West Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Front half of Car 4",
+                          "note":  "Staircase at Car 4 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "East Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Boundary of Cars 4 and 5",
+                          "note":  "Staircase at the Car 4/5 boundary leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Côte-Sainte-Catherine",
+        "exits":  [
+                      {
+                          "name":  "East Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Middle of Car 5",
+                          "note":  "Staircase at Car 5 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "West Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Middle of Car 6",
+                          "note":  "Staircase at Car 6 leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Côte-Vertu",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Two staircases along Car 4",
+                          "note":  "Dual staircases at Car 4 lead to the mezzanine and main exits."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Near Car 4/5 boundary",
+                          "note":  "Step-free elevator access to the mezzanine and street level."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Côte-Vertu",
+        "exits":  [
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Near Car 5/6 boundary",
+                          "note":  "Step-free elevator access to the mezzanine and street level."
+                      },
+                      {
+                          "name":  "Main Exit (Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Two staircases along Car 6",
+                          "note":  "Dual staircases at Car 6 lead to the mezzanine and main exits."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Crémazie",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Front of Car 4",
+                          "note":  "Stairs up to the mezzanine at Car 4."
+                      },
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Rear of Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Crémazie",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Front of Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      },
+                      {
+                          "name":  "Main Exit (Back-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear of Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "De la Concorde",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Car 3",
+                          "note":  "Stairs up to the mezzanine at Car 3."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Beside Car 3 stairs",
+                          "note":  "Step-free elevator access at Car 3."
+                      },
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "De la Concorde",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Car 5",
+                          "note":  "Stairs up to the mezzanine at Car 5."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Beside Car 7 stairs",
+                          "note":  "Step-free elevator access at Car 7."
+                      },
+                      {
+                          "name":  "Main Exit (Back-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Car 7",
+                          "note":  "Stairs up to the mezzanine at Car 7."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "De la Savane",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Middle of Car 1",
+                          "note":  "Single staircase exit located at Car 1."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "De la Savane",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Middle of Car 9",
+                          "note":  "Single staircase exit located at Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Du Collège",
+        "exits":  [
+                      {
+                          "name":  "Édicule B (du Collège)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Stairs ahead of Car 1 lead to Édicule B (rue du Collège)."
+                      },
+                      {
+                          "name":  "Édicule B (du Collège) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Elevator next to Car 1 for step-free access to Édicule B (rue du Collège)."
+                      },
+                      {
+                          "name":  "Édicule A (Cartier)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Stairs behind Car 9 lead to Édicule A (rue Cartier)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Du Collège",
+        "exits":  [
+                      {
+                          "name":  "Édicule A (Cartier)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Stairs ahead of Car 1 lead to Édicule A (rue Cartier)."
+                      },
+                      {
+                          "name":  "Édicule B (du Collège)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Stairs behind Car 9 lead to Édicule B (rue du Collège)."
+                      },
+                      {
+                          "name":  "Édicule B (du Collège) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Elevator next to Car 9 for step-free access to Édicule B (rue du Collège)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Georges-Vanier",
+        "exits":  [
+                      {
+                          "name":  "West Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Middle of Car 3",
+                          "note":  "Staircase at Car 3 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "East Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear half of Car 4",
+                          "note":  "Staircase at Car 4 leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Georges-Vanier",
+        "exits":  [
+                      {
+                          "name":  "East Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front half of Car 6",
+                          "note":  "Staircase at Car 6 leading to the mezzanine and street exit."
+                      },
+                      {
+                          "name":  "West Staircase (Main Exit)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Front half of Car 7",
+                          "note":  "Staircase at Car 7 leading to the mezzanine and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Henri-Bourassa",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit (Car 6 Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear of Car 6",
+                          "note":  "Stairs up to exit at Car 6."
+                      },
+                      {
+                          "name":  "Sortie / Exit (Car 8 Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Front of Car 8",
+                          "note":  "Stairs up to exit at Car 8."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Beside Car 8 stairs",
+                          "note":  "Step-free elevator up to exit at Car 8."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Henri-Bourassa",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit (Montmorency Platform – Car 3)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Montmorency platform, Car 3",
+                          "note":  "Stairs up to exit from the Montmorency-bound platform at Car 3."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit (Montmorency Platform)",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Montmorency platform, beside Car 3 stairs",
+                          "note":  "Step-free elevator to exit on the Montmorency-bound platform at Car 3."
+                      },
+                      {
+                          "name":  "Sortie / Exit (Terminus Platform – Car 2)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Henri-Bourassa Terminus platform, Car 2",
+                          "note":  "Stairs up to exit from the Henri-Bourassa Terminus arrival platform at Car 2."
+                      },
+                      {
+                          "name":  "Sortie / Exit (Terminus Platform – Car 4)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Henri-Bourassa Terminus platform, Car 4",
+                          "note":  "Stairs to exit from the Terminus platform at Car 4 (no step-free elevator access here)."
+                      },
+                      {
+                          "name":  "Elevator Access via Montmorency Platform (Terminus Car 8)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Henri-Bourassa Terminus platform, Car 8",
+                          "note":  "Step-free corridor at Car 8 of the Terminus platform leading to the Montmorency platform elevator."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Jarry",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear of Car 8",
+                          "note":  "Stairs up to the mezzanine at the rear of Car 8."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Center of Car 9",
+                          "note":  "Stairs up to the mezzanine at Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Jarry",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Center of Car 1",
+                          "note":  "Stairs up to the mezzanine at Car 1."
+                      },
+                      {
+                          "name":  "Main Exit (Car 2 Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Front of Car 2",
+                          "note":  "Stairs up to the mezzanine at the front of Car 2."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Jean-Talon",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit (Main Mezzanine)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Stairs up to the main exit mezzanine at Car 1."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Beside front stairs",
+                          "note":  "Step-free elevator up to the exit mezzanine at Car 1."
+                      },
+                      {
+                          "name":  "Transfer – Blue Line (Snowdon / Saint-Michel via Mezzanine)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front passage",
+                          "note":  "Transfer corridor toward Blue line platforms (Snowdon and Saint-Michel) from Car 1."
+                      },
+                      {
+                          "name":  "Transfer – Blue Line (Snowdon / Saint-Michel)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Mid-rear transfer passage",
+                          "note":  "Stairs and escalator directly to Blue line platforms (Snowdon and Saint-Michel) at Car 6."
+                      },
+                      {
+                          "name":  "Elevator – Blue Line Transfer (Snowdon / Saint-Michel)",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Beside Car 6 transfer",
+                          "note":  "Step-free elevator down to Blue line platforms (Snowdon and Saint-Michel) at Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Jean-Talon",
+        "exits":  [
+                      {
+                          "name":  "Transfer – Blue Line (Snowdon / Saint-Michel)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front transfer passage",
+                          "note":  "Stairs and escalator down to Blue line platforms (Snowdon and Saint-Michel) at Car 4."
+                      },
+                      {
+                          "name":  "Sortie / Exit – Rue Saint-Hubert",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Mid-front passage",
+                          "note":  "Escalator and stairs to Rue Saint-Hubert exit at Car 4."
+                      },
+                      {
+                          "name":  "Sortie / Exit (Main Mezzanine)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear of platform",
+                          "note":  "Stairs up to the main exit mezzanine at Car 9."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Beside rear stairs",
+                          "note":  "Step-free elevator up to the exit mezzanine at Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Laurier",
+        "exits":  [
+                      {
+                          "name":  "Sortie A – Saint-Joseph",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform (Exit A)",
+                          "note":  "Escalator and stairs to Boulevard Saint-Joseph (Exit A) at Car 1."
+                      },
+                      {
+                          "name":  "Sortie B – Laurier",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear of platform (Exit B)",
+                          "note":  "Stairs to Avenue Laurier (Exit B) just past Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Laurier",
+        "exits":  [
+                      {
+                          "name":  "Sortie B – Laurier",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform (Exit B)",
+                          "note":  "Stairs to Avenue Laurier (Exit B) just past Car 1."
+                      },
+                      {
+                          "name":  "Sortie A – Saint-Joseph",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear of platform (Exit A)",
+                          "note":  "Escalator and stairs to Boulevard Saint-Joseph (Exit A) at Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Lionel-Groulx",
+        "exits":  [
+                      {
+                          "name":  "Transfer to Green Line (Angrignon)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 1–9",
+                          "landmark":  "Opposite side of lower island platform",
+                          "note":  "Direct same-level cross-platform transfer to Green Line direction Angrignon."
+                      },
+                      {
+                          "name":  "Transfer to Upper Platform (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Stairs up to upper platform",
+                          "note":  "Stairs up to upper platform for Green Line (Honoré-Beaugrand) and Orange Line (Montmorency)."
+                      },
+                      {
+                          "name":  "Transfer to Upper Platform (West Escalator)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Escalator up to upper platform",
+                          "note":  "Escalator up to upper platform for Green Line (Honoré-Beaugrand) and Orange Line (Montmorency)."
+                      },
+                      {
+                          "name":  "Elevator to Upper Platform \u0026 Exit",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center elevator",
+                          "note":  "Elevator up to upper platform for transfers and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit \u0026 Upper Platform (East Escalators)",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "Escalators up to upper platform \u0026 exit",
+                          "note":  "Escalators up to upper platform for street exit and transfers to Honoré-Beaugrand / Montmorency."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Lionel-Groulx",
+        "exits":  [
+                      {
+                          "name":  "Transfer to Green Line (Honoré-Beaugrand)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 1–9",
+                          "landmark":  "Opposite side of upper island platform",
+                          "note":  "Direct same-level cross-platform transfer to Green Line direction Honoré-Beaugrand."
+                      },
+                      {
+                          "name":  "Sortie / Exit (East Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Sortie / Exit passage",
+                          "note":  "Escalator and stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Sortie / Exit elevator",
+                          "note":  "Elevator up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit (West Escalator \u0026 Stairs)",
+                          "type":  "escalator",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Sortie / Exit passage",
+                          "note":  "Escalator and stairs up to mezzanine and street exit."
+                      },
+                      {
+                          "name":  "Transfer Elevator to Lower Platform",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Center elevator to lower platform",
+                          "note":  "Elevator down to lower platform for Green Line (Angrignon) and Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Transfer to Lower Platform (Escalator)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Escalator down to lower platform",
+                          "note":  "Escalator down to lower platform for Green Line (Angrignon) and Orange Line (Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Transfer to Lower Platform (Stairs)",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Stairs down to lower platform",
+                          "note":  "Stairs down to lower platform for Green Line (Angrignon) and Orange Line (Côte-Vertu)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Lucien-L\u0027Allier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Single staircase exit directly behind Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Lucien-L\u0027Allier",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Single staircase exit directly ahead of Car 1."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Montmorency",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs – Departure Platform)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Departure platform, Car 2",
+                          "note":  "Stairs at Car 2 of the Côte-Vertu departure platform (some arriving trains also dock here)."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit – Departure Platform)",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Departure platform, beside Car 4 stairs",
+                          "note":  "Step-free elevator at Car 4 of the Côte-Vertu departure platform."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs – Departure Platform)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Departure platform, Car 4",
+                          "note":  "Stairs at Car 4 of the Côte-Vertu departure platform (some arriving trains also dock here)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Montmorency",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6. Same cars align with exits if train arrives on the departure platform."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Beside Car 6 stairs",
+                          "note":  "Step-free elevator access at Car 6."
+                      },
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Car 8",
+                          "note":  "Stairs up to the mezzanine at Car 8. Same cars align with exits if train arrives on the departure platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Mont-Royal",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Front of Car 7",
+                          "note":  "Stairs up to the mezzanine at the front of Car 7."
+                      },
+                      {
+                          "name":  "Main Exit (Center Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Rear of Car 7",
+                          "note":  "Stairs up to the mezzanine at the rear of Car 7."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Between Cars 8 and 9",
+                          "note":  "Stairs up to the mezzanine near the rear of the train between Cars 8 and 9."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Beside rear stairs",
+                          "note":  "Step-free elevator access between Cars 8 and 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Mont-Royal",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Between Cars 1 and 2",
+                          "note":  "Stairs up to the mezzanine near the front of the train between Cars 1 and 2."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Beside front stairs",
+                          "note":  "Step-free elevator access between Cars 1 and 2."
+                      },
+                      {
+                          "name":  "Main Exit (Center Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front of Car 3",
+                          "note":  "Stairs up to the mezzanine at the front of Car 3."
+                      },
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Rear of Car 3",
+                          "note":  "Stairs up to the mezzanine at the rear of Car 3."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Namur",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Staircase exit directly ahead of Car 1."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Namur",
+        "exits":  [
+                      {
+                          "name":  "Main Exit",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Staircase exit directly behind Car 9."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Place-d\u0027Armes",
+        "exits":  [
+                      {
+                          "name":  "Palais des Congrès / Complexe Guy-Favreau — Elevator",
+                          "type":  "elevator",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Front half of Car 3",
+                          "note":  "Step-free elevator at Car 3 to the mezzanine for Palais des Congrès and Complexe Guy-Favreau."
+                      },
+                      {
+                          "name":  "Palais des Congrès / Complexe Guy-Favreau — Stairs",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Rear half of Car 3",
+                          "note":  "Stairs at Car 3 closest to Palais des Congrès and Complexe Guy-Favreau."
+                      },
+                      {
+                          "name":  "Central Mezzanine Stairs",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear half of Car 4",
+                          "note":  "Stairs at Car 4 leading to the main mezzanine."
+                      },
+                      {
+                          "name":  "Sortie / Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Front half of Car 5",
+                          "note":  "Stairs at Car 5 closest to the main street exit (Sortie / Exit)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Place-d\u0027Armes",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit Stairs",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Rear half of Car 5",
+                          "note":  "Stairs at Car 5 closest to the main street exit (Sortie / Exit)."
+                      },
+                      {
+                          "name":  "Central Mezzanine Stairs",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front half of Car 6",
+                          "note":  "Stairs at Car 6 leading to the main mezzanine."
+                      },
+                      {
+                          "name":  "Palais des Congrès / Complexe Guy-Favreau — Stairs",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Front half of Car 7",
+                          "note":  "Stairs at Car 7 closest to Palais des Congrès and Complexe Guy-Favreau."
+                      },
+                      {
+                          "name":  "Palais des Congrès / Complexe Guy-Favreau — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 7",
+                          "landmark":  "Rear half of Car 7",
+                          "note":  "Step-free elevator at Car 7 to the mezzanine for Palais des Congrès and Complexe Guy-Favreau."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Place-Saint-Henri",
+        "exits":  [
+                      {
+                          "name":  "Main Mezzanine Stairs (Saint-Ferdinand / Saint-Jacques)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear half of Car 4",
+                          "note":  "Stairs at Car 4 to the mezzanine serving exits A (Saint-Ferdinand), B (Place Saint-Henri), and C (Saint-Jacques)."
+                      },
+                      {
+                          "name":  "Édicule C (Saint-Jacques) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear half of Car 6",
+                          "note":  "Step-free elevator at Car 6 directly to Édicule C (rue Saint-Jacques)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Place-Saint-Henri",
+        "exits":  [
+                      {
+                          "name":  "Édicule B (Place Saint-Henri) — Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Middle of Car 1",
+                          "note":  "Step-free elevator at Car 1 directly to Édicule B (Place Saint-Henri)."
+                      },
+                      {
+                          "name":  "Main Mezzanine Stairs (Saint-Ferdinand / Saint-Jacques)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front half of Car 6",
+                          "note":  "Stairs at Car 6 to the mezzanine serving exits A (Saint-Ferdinand), B (Place Saint-Henri), and C (Saint-Jacques)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Plamondon",
+        "exits":  [
+                      {
+                          "name":  "Édicule A (Plamondon)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform (ramp)",
+                          "note":  "Pedestrian ramp ahead of Car 1 leads to Édicule A (avenue Plamondon)."
+                      },
+                      {
+                          "name":  "Édicule B (Van Horne)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Stairs behind Car 9 lead to Édicule B (avenue Van Horne)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Plamondon",
+        "exits":  [
+                      {
+                          "name":  "Édicule B (Van Horne)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Stairs ahead of Car 1 lead to Édicule B (avenue Van Horne)."
+                      },
+                      {
+                          "name":  "Édicule A (Plamondon)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform (ramp)",
+                          "note":  "Pedestrian ramp behind Car 9 leads to Édicule A (avenue Plamondon)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Rosemont",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Front Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Car 2 staircase",
+                          "note":  "Stairs up to the mezzanine at Car 2."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Between Cars 2 and 3",
+                          "note":  "Step-free elevator access near the boundary of Cars 2 and 3."
+                      },
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Car 4 staircase",
+                          "note":  "Stairs up to the mezzanine at Car 4."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Rosemont",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Car 6 staircase",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      },
+                      {
+                          "name":  "Elevator (Accessible Exit)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "Between Cars 7 and 8",
+                          "note":  "Step-free elevator access near the boundary of Cars 7 and 8."
+                      },
+                      {
+                          "name":  "Main Exit (Rear Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Car 8 staircase",
+                          "note":  "Stairs up to the mezzanine at Car 8."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Sauvé",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear of Car 4",
+                          "note":  "Stairs up to the mezzanine at Car 4."
+                      },
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front of Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Sauvé",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (East Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear of Car 4",
+                          "note":  "Stairs up to the mezzanine at Car 4."
+                      },
+                      {
+                          "name":  "Main Exit (West Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Front of Car 6",
+                          "note":  "Stairs up to the mezzanine at Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Sherbrooke",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Mezzanine)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Central staircase",
+                          "note":  "Stairs up to the central mezzanine aligned with Cars 4–5."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Sherbrooke",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Mezzanine)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 5–6",
+                          "landmark":  "Central staircase",
+                          "note":  "Stairs up to the central mezzanine aligned with Cars 5–6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Snowdon",
+        "exits":  [
+                      {
+                          "name":  "Transfer to Blue Line (Saint-Michel) — East Stairs",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 2–3",
+                          "landmark":  "Stairs down to lower platform",
+                          "note":  "Take stairs at Car 3 (or walk via Car 2 corridor) down to the lower platform for Blue Line trains toward Saint-Michel."
+                      },
+                      {
+                          "name":  "Transfer to Blue Line (Saint-Michel) — Mid Stairs",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Central stairs down to lower platform",
+                          "note":  "Stairs at Car 5 lead down to the lower platform for Blue Line trains toward Saint-Michel."
+                      },
+                      {
+                          "name":  "Transfer to Blue Line (Saint-Michel) — West Stairs",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Stairs down to lower platform",
+                          "note":  "Stairs at Car 7 lead down to the lower platform for Blue Line trains toward Saint-Michel."
+                      },
+                      {
+                          "name":  "Elevator (Sortie / Exit \u0026 Lower Platform)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 8",
+                          "landmark":  "Rear end near Car 8",
+                          "note":  "Elevator at Car 8 connects to the lower platform (Blue Line Saint-Michel / Orange Montmorency) and street exit."
+                      },
+                      {
+                          "name":  "Sortie / Exit (Escalator)",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Rear end of platform (Sortie / Exit)",
+                          "note":  "Exit corridor at Cars 8–9 leads to the mezzanine and street exit; also has an escalator down to the lower platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Snowdon",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit \u0026 Upper Platform Escalator",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Front end of platform",
+                          "note":  "Escalator at Cars 1–2 goes up to the upper platform and main street exit (Sortie / Exit)."
+                      },
+                      {
+                          "name":  "Elevator (Sortie / Exit \u0026 Upper Platform)",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 2",
+                          "landmark":  "Near Car 2 corridor",
+                          "note":  "Elevator at Car 2 provides step-free access to the upper platform and street exit."
+                      },
+                      {
+                          "name":  "Transfer to Blue Line (Saint-Michel) — Cross-platform",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 2–6",
+                          "landmark":  "Same-level corridors at Cars 2, 4, and 6",
+                          "note":  "Direct cross-platform transfer to Blue Line (direction Saint-Michel) on the same level via passages at Cars 2, 4, and 6."
+                      },
+                      {
+                          "name":  "Stairs to Upper Platform \u0026 Exit",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Stairs up near Car 3",
+                          "note":  "Stairs at Car 3 lead up to the upper platform (Orange Line Côte-Vertu) and exit."
+                      },
+                      {
+                          "name":  "Stairs to Upper Platform (Mid)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Central stairs up at Car 5",
+                          "note":  "Stairs at Car 5 lead up to the upper platform (Orange Line Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Stairs to Upper Platform (Rear)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 7–8",
+                          "landmark":  "Stairs up at Car 7",
+                          "note":  "Stairs at Car 7 (near Car 8 corridor) lead up to the upper platform (Orange Line Côte-Vertu)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Square-Victoria–OACI",
+        "exits":  [
+                      {
+                          "name":  "South/West Staircase",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Cars 1–2",
+                          "landmark":  "Between Cars 1 and 2",
+                          "note":  "Staircase at the Car 1/2 boundary leading to the mezzanine."
+                      },
+                      {
+                          "name":  "North/East Staircase",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Between Cars 3 and 4",
+                          "note":  "Staircase at the Car 3/4 boundary leading to the mezzanine."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Square-Victoria–OACI",
+        "exits":  [
+                      {
+                          "name":  "North/East Staircase",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Between Cars 6 and 7",
+                          "note":  "Staircase at the Car 6/7 boundary leading to the mezzanine."
+                      },
+                      {
+                          "name":  "South/West Staircase",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Cars 8–9",
+                          "landmark":  "Between Cars 8 and 9",
+                          "note":  "Staircase at the Car 8/9 boundary leading to the mezzanine."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Vendôme",
+        "exits":  [
+                      {
+                          "name":  "Accès ouest / West access (Autobus / Gare Vendôme)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Middle of Car 4",
+                          "note":  "Stairs at Car 4 to West access, bus terminal, and exo Gare Vendôme."
+                      },
+                      {
+                          "name":  "Accès est / East access (CUSM / MUHC \u0026 Gare Vendôme)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Rear half of Car 5",
+                          "note":  "Stairs at Car 5 to East access, MUHC hospital tunnel, and Gare Vendôme."
+                      },
+                      {
+                          "name":  "Accès est / East access — Elevator (CUSM / MUHC)",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Middle of Car 6",
+                          "note":  "Step-free elevator at Car 6 to East access, MUHC hospital, and Gare Vendôme."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Vendôme",
+        "exits":  [
+                      {
+                          "name":  "Accès est / East access (CUSM / MUHC \u0026 Gare Vendôme)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Rear half of Car 4",
+                          "note":  "Stairs at Car 4 to East access, MUHC hospital tunnel, and Gare Vendôme."
+                      },
+                      {
+                          "name":  "Accès est / East access — Elevator (CUSM / MUHC)",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Between Cars 4 and 5",
+                          "note":  "Step-free elevator between Cars 4 and 5 to East access, MUHC hospital, and Gare Vendôme."
+                      },
+                      {
+                          "name":  "Accès ouest / West access (Autobus / Gare Vendôme)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Middle of Car 6",
+                          "note":  "Stairs at Car 6 to West access, bus terminal, and exo Gare Vendôme."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Côte-Vertu",
+        "destination":  "Villa-Maria",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Stairs directly behind Car 9 lead to the mezzanine and bus loop."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 9",
+                          "landmark":  "Rear end of platform",
+                          "note":  "Step-free elevator behind Car 9 to the mezzanine and street level."
+                      }
+                  ]
+    },
+    {
+        "line":  "Orange",
+        "direction":  "Montmorency",
+        "destination":  "Villa-Maria",
+        "exits":  [
+                      {
+                          "name":  "Main Exit (Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Stairs directly ahead of Car 1 lead to the mezzanine and bus loop."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform",
+                          "note":  "Step-free elevator ahead of Car 1 to the mezzanine and street level."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Berri-UQAM",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Sortie (Front-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Front-mid platform stairs",
+                          "note":  "Stairs from Yellow Line arrival terminus to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Angrignon) \u0026 Orange (Côte-Vertu / Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Front-mid transfer stairs",
+                          "note":  "Stairs to Green Line (Angrignon) and Orange Line (Côte-Vertu / Montmorency)."
+                      },
+                      {
+                          "name":  "Sortie (Back-Mid Stairs)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Back-mid platform stairs",
+                          "note":  "Stairs from Yellow Line arrival terminus to main exit (Sortie)."
+                      },
+                      {
+                          "name":  "Transfer – Green (Honoré-Beaugrand) \u0026 Orange (Côte-Vertu / Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "Back-mid transfer stairs",
+                          "note":  "Stairs to Green Line (Honoré-Beaugrand) and Orange Line (Côte-Vertu / Montmorency)."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Longueuil–Université-de-Sherbrooke",
+        "destination":  "Berri-UQAM",
+        "exits":  [
+                      {
+                          "name":  "Main Access Stairs (Front-Mid)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Front-mid boarding stairs",
+                          "note":  "Stairs connecting to Yellow Line overpass for exits and transfers to Green and Orange lines."
+                      },
+                      {
+                          "name":  "Main Access Stairs (Back-Mid)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Back-mid boarding stairs",
+                          "note":  "Stairs connecting to Yellow Line overpass for exits and transfers to Green and Orange lines."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Berri-UQAM",
+        "destination":  "Jean-Drapeau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Parc Jean-Drapeau exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Centre of platform",
+                          "note":  "Accessible elevator to mezzanine and Parc Jean-Drapeau exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Parc Jean-Drapeau exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Longueuil–Université-de-Sherbrooke",
+        "destination":  "Jean-Drapeau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Parc Jean-Drapeau exit."
+                      },
+                      {
+                          "name":  "Elevator",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Centre of platform",
+                          "note":  "Accessible elevator to mezzanine and Parc Jean-Drapeau exit."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Cars 6–7",
+                          "landmark":  "",
+                          "note":  "Stairs to mezzanine and Parc Jean-Drapeau exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Berri-UQAM",
+        "destination":  "Longueuil–Université-de-Sherbrooke",
+        "exits":  [
+                      {
+                          "name":  "Main Access Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Boarding platform",
+                          "note":  "Stairs from mezzanine to Berri-UQAM-bound boarding platform."
+                      },
+                      {
+                          "name":  "Main Access Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Boarding platform",
+                          "note":  "Stairs from mezzanine to Berri-UQAM-bound boarding platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Yellow",
+        "direction":  "Longueuil–Université-de-Sherbrooke",
+        "destination":  "Longueuil–Université-de-Sherbrooke",
+        "exits":  [
+                      {
+                          "name":  "Main Exit Stairs (East)",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Arrival terminus",
+                          "note":  "Stairs from terminus arrival platform to mezzanine and Longueuil bus terminal."
+                      },
+                      {
+                          "name":  "Main Exit Stairs (West)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Arrival terminus",
+                          "note":  "Stairs from terminus arrival platform to mezzanine and Longueuil bus terminal."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Acadie",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard de l\u0027Acadie / Rue Beaumont",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Center mezzanine",
+                          "note":  "Stairs to mezzanine at Car 4. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Acadie",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard de l\u0027Acadie / Rue Beaumont",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Center mezzanine",
+                          "note":  "Stairs to mezzanine at Car 3. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Côte-des-Neiges",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Chemin de la Côte-des-Neiges",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "Near front of 6-car train",
+                          "note":  "Stairs up to mezzanine at Car 2. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Côte-des-Neiges",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Chemin de la Côte-des-Neiges",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Near rear of 6-car train",
+                          "note":  "Stairs up to mezzanine at Car 5 (down-stairs adjacent at Car 5–6). Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "De Castelnau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Rue Saint-Denis / Rue De Castelnau",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "Staggered platform stairs",
+                          "note":  "Staggered stopping position — stairs up are also at Car 2 in this direction. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "De Castelnau",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Rue Saint-Denis / Rue De Castelnau",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "Staggered platform stairs",
+                          "note":  "Stairs up to mezzanine at Car 2. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "D\u0027Iberville",
+        "exits":  [
+                      {
+                          "name":  "Édicule A — Rue D\u0027Iberville",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up at Car 1 and far front end toward Rue D\u0027Iberville."
+                      },
+                      {
+                          "name":  "Elevator — Rue D\u0027Iberville",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Next to D\u0027Iberville stairs",
+                          "note":  "Step-free elevator access at Car 1."
+                      },
+                      {
+                          "name":  "Édicule B — Rue Louis-Hébert",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "West end of platform",
+                          "note":  "Stairs up to Louis-Hébert exit at Car 6. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "D\u0027Iberville",
+        "exits":  [
+                      {
+                          "name":  "Édicule B — Rue Louis-Hébert",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "West end of platform",
+                          "note":  "Stairs up to Louis-Hébert exit at Car 1. Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Édicule A — Rue D\u0027Iberville",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up at Car 6 and far east end toward Rue D\u0027Iberville."
+                      },
+                      {
+                          "name":  "Elevator — Rue D\u0027Iberville",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "Next to D\u0027Iberville stairs",
+                          "note":  "Step-free elevator access at Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Édouard-Montpetit",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard Édouard-Montpetit / Avenue Vincent-d\u0027Indy",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Cars 3–4",
+                          "landmark":  "Central stairs",
+                          "note":  "Two sets of stairs up from platform at Car 4 and Car 3–4 boundary. Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Elevator — Boulevard Édouard-Montpetit",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Next to central stairs",
+                          "note":  "Step-free elevator access at Car 4."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Édouard-Montpetit",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard Édouard-Montpetit / Avenue Vincent-d\u0027Indy",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Central stairs",
+                          "note":  "Two sets of stairs up from platform at Car 3 (front and rear of Car 3). Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Elevator — Boulevard Édouard-Montpetit",
+                          "type":  "elevator",
+                          "zone":  "mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Next to central stairs",
+                          "note":  "Step-free elevator access at Car 3."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Fabre",
+        "exits":  [
+                      {
+                          "name":  "Édicule A — Avenue Papineau",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up at the far front end past Car 1 toward Avenue Papineau."
+                      },
+                      {
+                          "name":  "Édicule B — Rue Fabre",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "West end of platform",
+                          "note":  "Stairs up to Fabre exit at rear Car 6. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Fabre",
+        "exits":  [
+                      {
+                          "name":  "Édicule B — Rue Fabre",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "West end of platform",
+                          "note":  "Stairs up to Fabre exit at front Car 1. Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Édicule A — Avenue Papineau",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up at the far rear end past Car 6 toward Avenue Papineau."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Jean-Talon",
+        "exits":  [
+                      {
+                          "name":  "Transfer – Orange Line (Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Escalator and stairs to Orange line (Montmorency) at Car 1."
+                      },
+                      {
+                          "name":  "Sortie / Exit – Rue Saint-Hubert",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Escalator and stairs to Rue Saint-Hubert exit at Car 1."
+                      },
+                      {
+                          "name":  "Transfer – Orange Line (Côte-Vertu)",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear of 6-car train",
+                          "note":  "Escalator and stairs to Orange line (Côte-Vertu) at Car 6."
+                      },
+                      {
+                          "name":  "Sortie / Exit",
+                          "type":  "escalator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear of 6-car train",
+                          "note":  "Escalator and stairs to the main exit at Car 6."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit \u0026 Orange Line",
+                          "type":  "elevator",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 6",
+                          "landmark":  "Beside Car 6 exit",
+                          "note":  "Step-free elevator to Sortie / Exit, Côte-Vertu, and Montmorency (via mezzanine) near Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Jean-Talon",
+        "exits":  [
+                      {
+                          "name":  "Transfer – Orange Line (Côte-Vertu)",
+                          "type":  "transfer",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Escalator and stairs to Orange line (Côte-Vertu) at Car 1."
+                      },
+                      {
+                          "name":  "Sortie / Exit",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Escalator and stairs to the main exit at Car 1."
+                      },
+                      {
+                          "name":  "Elevator – Sortie / Exit \u0026 Orange Line",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front of platform",
+                          "note":  "Step-free elevator to Sortie / Exit, Côte-Vertu, and Montmorency (via mezzanine) at Car 1."
+                      },
+                      {
+                          "name":  "Transfer – Orange Line (Montmorency)",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Mid-rear passage",
+                          "note":  "Escalator and stairs to Orange line (Montmorency) between Cars 4 and 5."
+                      },
+                      {
+                          "name":  "Sortie / Exit – Rue Saint-Hubert",
+                          "type":  "escalator",
+                          "zone":  "mid",
+                          "car_range":  "Cars 4–5",
+                          "landmark":  "Mid-rear passage",
+                          "note":  "Escalator and stairs to Rue Saint-Hubert exit between Cars 4 and 5."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Outremont",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Avenue Van Horne / Avenue Wiseman",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up to mezzanine at the front car (Car 1). Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Elevator — Avenue Van Horne",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Far front end of platform",
+                          "note":  "Step-free elevator access at the front of Car 1."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Outremont",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Avenue Van Horne / Avenue Wiseman",
+                          "type":  "stairs",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "East end of platform",
+                          "note":  "Stairs up to mezzanine at the rear car (Car 6). Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "Elevator — Avenue Van Horne",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "Far east end of platform",
+                          "note":  "Step-free elevator access at the rear of Car 6."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Parc",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Avenue du Parc / Gare Parc",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "East end stairs",
+                          "note":  "Stairs to mezzanine and Parc commuter train station at Car 2. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Parc",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Avenue du Parc / Gare Parc",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "East end stairs",
+                          "note":  "Stairs to mezzanine and Parc commuter train station at Car 5. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Saint-Michel",
+        "exits":  [
+                      {
+                          "name":  "East Exit — Boulevard Saint-Michel",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "Terminus arrival platform",
+                          "note":  "Terminus arrival platform. Stairs up at Car 2. Blue Line runs 6-car trains."
+                      },
+                      {
+                          "name":  "West Exit — Rue Jean-Talon",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Terminus arrival platform",
+                          "note":  "Terminus arrival platform. Stairs up at Car 3."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Saint-Michel",
+        "exits":  [
+                      {
+                          "name":  "West Exit — Rue Jean-Talon",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Departure platform",
+                          "note":  "Stairs at Car 4 on the Snowdon-bound departure platform."
+                      },
+                      {
+                          "name":  "East Exit — Boulevard Saint-Michel",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Departure platform",
+                          "note":  "Stairs at Car 5 on the Snowdon-bound departure platform."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Snowdon",
+        "exits":  [
+                      {
+                          "name":  "Stairs to Upper Platform (Orange Line Côte-Vertu)",
+                          "type":  "stairs",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Stairs up at Car 1",
+                          "note":  "Stairs at Car 1 lead up to the upper platform (Orange Line toward Côte-Vertu)."
+                      },
+                      {
+                          "name":  "Stairs to Upper Platform (Mid)",
+                          "type":  "stairs",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Stairs up at Car 3",
+                          "note":  "Stairs at Car 3 lead up to the upper platform."
+                      },
+                      {
+                          "name":  "Transfer to Orange Line (Montmorency) — Cross-platform",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 2–6",
+                          "landmark":  "Same-level corridors at Cars 2, 4, and 6",
+                          "note":  "Direct cross-platform transfer to Orange Line (direction Montmorency) on the same level."
+                      },
+                      {
+                          "name":  "Stairs to Upper Platform (Rear)",
+                          "type":  "stairs",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 5",
+                          "landmark":  "Stairs up at Car 5",
+                          "note":  "Stairs at Car 5 lead up to the upper platform."
+                      },
+                      {
+                          "name":  "Sortie / Exit \u0026 Upper Platform Escalator",
+                          "type":  "escalator",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear end behind Car 6",
+                          "note":  "Escalator behind Car 6 goes up to the upper platform and main street exit."
+                      },
+                      {
+                          "name":  "Elevator (Sortie / Exit \u0026 Upper Platform)",
+                          "type":  "elevator",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "Rear end near Car 6",
+                          "note":  "Elevator at Car 6 provides step-free access to the upper platform and street exit."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Snowdon",
+        "exits":  [
+                      {
+                          "name":  "Sortie / Exit (Escalator)",
+                          "type":  "escalator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end of platform (Sortie / Exit)",
+                          "note":  "Exit corridor ahead of Car 1 leads to the mezzanine and street exit; escalator down to lower platform (Orange Line Montmorency) is also at Car 1."
+                      },
+                      {
+                          "name":  "Elevator (Sortie / Exit \u0026 Orange Line Montmorency)",
+                          "type":  "elevator",
+                          "zone":  "front",
+                          "car_range":  "Car 1",
+                          "landmark":  "Front end near Car 1",
+                          "note":  "Elevator at Car 1 connects to the street exit and lower platform (Orange Line toward Montmorency)."
+                      },
+                      {
+                          "name":  "Transfer to Orange Line (Montmorency) — Front Stairs",
+                          "type":  "transfer",
+                          "zone":  "front-mid",
+                          "car_range":  "Car 2",
+                          "landmark":  "Stairs down at Car 2",
+                          "note":  "Stairs at Car 2 lead down to the lower platform for Orange Line trains toward Montmorency."
+                      },
+                      {
+                          "name":  "Transfer to Orange Line (Côte-Vertu) — Cross-platform",
+                          "type":  "transfer",
+                          "zone":  "mid",
+                          "car_range":  "Cars 1–5",
+                          "landmark":  "Same-level corridors at Cars 1, 3, and 5",
+                          "note":  "Direct cross-platform transfer to Orange Line (direction Côte-Vertu) on the same level via passages at Cars 1, 3, and 5."
+                      },
+                      {
+                          "name":  "Transfer to Orange Line (Montmorency) — Mid Stairs",
+                          "type":  "transfer",
+                          "zone":  "back-mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Stairs down at Car 4",
+                          "note":  "Stairs at Car 4 lead down to the lower platform for Orange Line trains toward Montmorency."
+                      },
+                      {
+                          "name":  "Transfer to Orange Line (Montmorency) — Rear Stairs",
+                          "type":  "transfer",
+                          "zone":  "back",
+                          "car_range":  "Car 6",
+                          "landmark":  "Stairs down at Car 6",
+                          "note":  "Stairs at Car 6 lead down to the lower platform for Orange Line trains toward Montmorency."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Saint-Michel",
+        "destination":  "Université-de-Montréal",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard Édouard-Montpetit / UdeM",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 3",
+                          "landmark":  "Center mezzanine",
+                          "note":  "Central stairs to mezzanine at Car 3. Blue Line runs 6-car trains."
+                      }
+                  ]
+    },
+    {
+        "line":  "Blue",
+        "direction":  "Snowdon",
+        "destination":  "Université-de-Montréal",
+        "exits":  [
+                      {
+                          "name":  "Main Exit — Boulevard Édouard-Montpetit / UdeM",
+                          "type":  "stairs",
+                          "zone":  "mid",
+                          "car_range":  "Car 4",
+                          "landmark":  "Center mezzanine",
+                          "note":  "Central stairs to mezzanine at Car 4. Blue Line runs 6-car trains."
+                      }
+                  ]
+    }
+]
