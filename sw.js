@@ -1,4 +1,4 @@
-const CACHE_NAME = 'metroalign-v2';
+const CACHE_NAME = 'metroalign-v3';
 
 const PRECACHE_ASSETS = [
   './',
