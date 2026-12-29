@@ -229,6 +229,11 @@
     return t().exitTypes[type] || type;
   }
 
+  function getExitName(exit) {
+    if (state.lang === 'fr' && exit.name_fr) return exit.name_fr;
+    return exit.name;
+  }
+
   function formatCarRange(carRange) {
     if (!carRange) return '';
     if (state.lang !== 'fr') return carRange;
@@ -495,6 +500,7 @@
             .filter((item) => item && typeof item === 'object')
             .map((item) => ({
               name: String(item.name || 'Exit').trim(),
+              name_fr: String(item.name_fr || '').trim(),
               type: normalizeExitType(item.type),
               zone: normalizeZone(item.zone),
               car_range: String(item.car_range || '').trim(),
@@ -546,7 +552,7 @@
         searchParts.push(rec.direction);
         for (const exit of rec.exits) {
           uniqueExits.add(normalizeText(exit.name));
-          searchParts.push(exit.name, exit.landmark, exit.note, exit.type);
+          searchParts.push(exit.name, exit.name_fr, exit.landmark, exit.note, exit.type);
         }
       }
 
@@ -1009,9 +1015,11 @@
       },
     });
 
+    const exitDisplayName = getExitName(exit);
+
     const header = el('div', { className: 'exit-card-header' }, [
       el('div', { className: 'exit-title-group' }, [
-        el('h3', { className: 'exit-name', textContent: exit.name }),
+        el('h3', { className: 'exit-name', textContent: exitDisplayName }),
         el('div', { className: 'exit-badges' }, badges),
       ]),
       editBtn,
@@ -1081,7 +1089,7 @@
       className: 'edit-note-input',
       rows: '2',
       placeholder: dict.notePlaceholder,
-      'aria-label': dict.noteAria(exit.name),
+      'aria-label': dict.noteAria(exitDisplayName),
     });
     noteInput.value = note;
 
