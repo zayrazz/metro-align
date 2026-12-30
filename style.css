@@ -734,8 +734,16 @@ body.show-car-range .car-toggle-btn {
   box-shadow: none;
 }
 
-/* Direction Segmented Control */
+/* Direction Segmented Control + Flip Button */
+.direction-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
 .direction-toggle {
+  flex: 1;
+  min-width: 0;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
@@ -744,6 +752,31 @@ body.show-car-range .car-toggle-btn {
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
+}
+
+.flip-dir-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.flip-dir-btn:active {
+  transform: scale(0.95);
+}
+
+.flip-dir-btn.is-active {
+  background: var(--bg-elevated);
+  border-color: var(--active-line-color);
+  color: var(--text-primary);
 }
 
 .dir-btn {
@@ -964,6 +997,18 @@ body.show-car-range .car-range-pill {
   text-align: center;
   user-select: none;
   transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.train-bar.is-ltr .train-bar-meta {
+  flex-direction: row-reverse;
+}
+
+.train-bar.is-ltr .zone-seg[data-zone="front"] {
+  border-radius: 4px 18px 18px 4px;
+}
+
+.train-bar.is-ltr .zone-seg[data-zone="back"] {
+  border-radius: 10px 4px 4px 10px;
 }
 
 .zone-seg[data-zone="front"] {
