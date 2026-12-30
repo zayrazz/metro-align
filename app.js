@@ -8,6 +8,7 @@
     OVERRIDES: 'metroalign_overrides',
     SHOW_CARS: 'metroalign_show_cars',
     LANG: 'metroalign_lang',
+    FLIPS: 'metroalign_flips',
   };
 
   const MAX_RECENTS = 6;
@@ -65,6 +66,9 @@
         transfer: 'Transfer',
       },
       frontDirLabel: (dir) => `◀ Front (${dir})`,
+      frontDirLabelRight: (dir) => `Front (${dir}) ▶`,
+      flipAria: 'Flip train direction',
+      flipTitle: 'Flip train direction (left/right)',
       standAtAria: (zoneLabel) => `Stand at ${zoneLabel} of train`,
       edited: 'Edited',
       edit: 'Edit',
@@ -134,6 +138,9 @@
         transfer: 'Correspondance',
       },
       frontDirLabel: (dir) => `◀ Avant (${dir})`,
+      frontDirLabelRight: (dir) => `Avant (${dir}) ▶`,
+      flipAria: 'Inverser la direction du train',
+      flipTitle: 'Inverser le sens du train (gauche/droite)',
       standAtAria: (zoneLabel) => `Placez-vous : ${zoneLabel} du train`,
       edited: 'Modifié',
       edit: 'Modifier',
@@ -205,6 +212,7 @@
     overrides: {},
     showCarRange: false,
     lang: 'en',
+    flips: {},
     loadError: false,
     selectedStation: null,
     selectedLine: null,
@@ -299,6 +307,10 @@
       dom.toggleCarRange.setAttribute('title', dict.carsTitle);
     }
 
+    if (dom.flipDirectionBtn) {
+      dom.flipDirectionBtn.setAttribute('title', dict.flipTitle);
+    }
+
     if (state.loadError) {
       if (dom.stationCount) dom.stationCount.textContent = dict.loadErrorTitle;
       if (dom.stationList) {
@@ -347,6 +359,7 @@
     dom.detailFavoriteBtn = document.getElementById('detail-favorite-btn');
     dom.detailLineTabs = document.getElementById('detail-line-tabs');
     dom.directionToggle = document.getElementById('direction-toggle');
+    dom.flipDirectionBtn = document.getElementById('flip-direction-btn');
     dom.exitsList = document.getElementById('exits-list');
   }
 
@@ -414,6 +427,25 @@
 
   function getOverrideKey(destination, line, direction, exitName) {
     return `${destination}|${line}|${direction}|${exitName}`;
+  }
+
+  function getFlipKey(destination, line, direction) {
+    return `${destination}|${line}|${direction}`;
+  }
+
+  function isDirectionFlipped(destination, line, direction) {
+    return Boolean(state.flips[getFlipKey(destination, line, direction)]);
+  }
+
+  function syncFlipButton() {
+    if (!dom.flipDirectionBtn || !state.selectedStation) return;
+    const flipped = isDirectionFlipped(
+      state.selectedStation,
+      state.selectedLine,
+      state.selectedDirection
+    );
+    dom.flipDirectionBtn.classList.toggle('is-active', flipped);
+    dom.flipDirectionBtn.setAttribute('aria-pressed', String(flipped));
   }
 
   function el(tag, attrs, children) {
@@ -867,6 +899,7 @@
     applyActiveLineTheme(state.selectedLine);
     renderLineTabs(station);
     renderDirectionToggle(station);
+    syncFlipButton();
     renderExits(station);
   }
 
@@ -926,6 +959,7 @@
           state.selectedDirection = rec.direction;
           state.editingExitKey = null;
           renderDirectionToggle(station);
+          syncFlipButton();
           renderExits(station);
         },
       });
@@ -1025,11 +1059,20 @@
       editBtn,
     ]);
 
-    // 5-Zone Train Bar
+    // 5-Zone Train Bar (default: LTR — train moves left → right, matching side platforms)
+    const flipped = isDirectionFlipped(
+      record.destination,
+      record.line,
+      record.direction
+    );
+    const orderedZones = flipped ? ZONES : [...ZONES].reverse();
+
     const trainMetaChildren = [
       el('span', {
         className: 'train-dir-label',
-        textContent: dict.frontDirLabel(record.direction),
+        textContent: flipped
+          ? dict.frontDirLabel(record.direction)
+          : dict.frontDirLabelRight(record.direction),
       }),
     ];
 
@@ -1049,7 +1092,7 @@
         role: 'img',
         'aria-label': dict.standAtAria(getZoneLabel(zone)),
       },
-      ZONES.map((z) =>
+      orderedZones.map((z) =>
         el('div', {
           className: z.id === zone ? 'zone-seg is-target' : 'zone-seg',
           dataset: { zone: z.id },
@@ -1058,7 +1101,7 @@
       )
     );
 
-    const trainBar = el('div', { className: 'train-bar' }, [
+    const trainBar = el('div', { className: flipped ? 'train-bar is-rtl' : 'train-bar is-ltr' }, [
       el('div', { className: 'train-bar-meta' }, trainMetaChildren),
       trainZones,
     ]);
@@ -1273,11 +1316,42 @@
         }
       });
     }
+
+    if (dom.flipDirectionBtn) {
+      dom.flipDirectionBtn.addEventListener('click', () => {
+        if (!state.selectedStation || !state.selectedLine || !state.selectedDirection) return;
+        const key = getFlipKey(
+          state.selectedStation,
+          state.selectedLine,
+          state.selectedDirection
+        );
+        if (state.flips[key]) {
+          delete state.flips[key];
+        } else {
+          state.flips[key] = true;
+        }
+        writeStorageJSON(STORAGE_KEYS.FLIPS, state.flips);
+        syncFlipButton();
+        const station = state.stationsByName.get(state.selectedStation);
+        if (station) renderExits(station);
+      });
+    }
   }
 
   // --- Service Worker Registration ---
   function registerServiceWorker() {
     if ('serviceWorker' in navigator) {
+      let hadController = Boolean(navigator.serviceWorker.controller);
+      let refreshing = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController || refreshing) {
+          hadController = true;
+          return;
+        }
+        refreshing = true;
+        window.location.reload();
+      });
+
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {
           // Registration may fail on file:// or non-HTTPS origins; app still works
@@ -1302,6 +1376,12 @@
     state.overrides =
       storedOverrides && typeof storedOverrides === 'object' && !Array.isArray(storedOverrides)
         ? storedOverrides
+        : {};
+
+    const storedFlips = readStorageJSON(STORAGE_KEYS.FLIPS, {});
+    state.flips =
+      storedFlips && typeof storedFlips === 'object' && !Array.isArray(storedFlips)
+        ? storedFlips
         : {};
 
     state.showCarRange = readStorageBool(STORAGE_KEYS.SHOW_CARS, false);
